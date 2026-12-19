@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Vansh Chaudhary 👋
 
-<!--
-**greyhat9999/greyhat9999** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CSE student (Galgotias University) learning **application security**.
 
-Here are some ideas to get you started:
+## Currently
+- Working through PortSwigger Web Security Academy
+- Learning networking and Linux through TryHackMe and OverTheWire
+- Writing up everything I learn
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Where to look
+- [security-writeups](link): lab and CTF write-ups
+- [security-notes](link): my learning notes
+
+## Connect
+- https://www.linkedin.com/in/vansh-chaudhary-965579457/
