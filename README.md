@@ -12,4 +12,4 @@ CSE student (Galgotias University) learning **application security**.
 - [security-notes](link): my learning notes
 
 ## Connect
-- https://www.linkedin.com/in/vansh-chaudhary-965579457/
+- https://www.linkedin.com/in/greyhat9999/
