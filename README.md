@@ -9,7 +9,7 @@ CSE student (Galgotias University) learning **application security**.
 
 ## Where to look
 - [security-writeups](link): lab and CTF write-ups
-- [security-notes](link): my learning notes
+- [security-notes](https://github.com/greyhat9999/security-notes): my learning notes
 
 ## Connect
-- https://www.linkedin.com/in/greyhat9999/
+- [Linkedin](https://www.linkedin.com/in/greyhat9999/)
